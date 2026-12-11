@@ -1,0 +1,6 @@
+{
+  "name": "Tic Tac Toe Ultimate",
+  "description": "A modern, responsive Tic Tac Toe web game featuring Player vs Player, an intelligent Minimax AI opponent, Best-of-3/5 series modes, sound effects, and persistent stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
